@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan Overlay — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 38rem; margin: 0 auto; padding: 2.5rem 1rem 4rem;
+    color: #15181d; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e8eaed; background: #14161a; }
+    .card { background: #1c2026; border-color: #2c3138; }
+    .key b { color: #e8eaed; }
+  }
+  h1 { font-size: 1.9rem; margin-bottom: .2rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.4rem; }
+  .sub { color: #6b7280; margin-top: 0; font-size: 1.05rem; }
+  .lead { font-size: 1.1rem; }
+  .card {
+    border: 1px solid #e3e6ea; border-radius: 10px;
+    padding: 1rem 1.2rem; margin: 1.2rem 0; background: #fafbfc;
+  }
+  .key { margin: .35rem 0; }
+  .swatch {
+    display: inline-block; width: 1rem; height: 1rem; border-radius: 3px;
+    vertical-align: -2px; margin-right: .5rem;
+  }
+  dt { font-weight: 600; margin-top: 1.1rem; }
+  dd { margin: .3rem 0 0; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #6b7280; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+
+<h1>Plan Overlay</h1>
+<p class="sub">Compare two drawing revisions and see exactly what changed.</p>
+
+<p class="lead">Open the two revisions. Plan Overlay lines them up by itself —
+even when the sheet has shifted, been rescaled or come back slightly rotated —
+marks what was added and what was taken out, and tells you in plain words.</p>
+
+<div class="card">
+  <p class="key"><span class="swatch" style="background:#dc2828"></span>
+     <b>Red</b> — on the older drawing only. Taken out.</p>
+  <p class="key"><span class="swatch" style="background:#006ee6"></span>
+     <b>Blue</b> — on the newer drawing only. Added.</p>
+  <p class="key"><span class="swatch" style="background:#c9ccd1"></span>
+     <b>Faded grey</b> — unchanged.</p>
+</div>
+
+<h2>Common questions</h2>
+
+<dl>
+  <dt>Do my drawings get uploaded anywhere?</dt>
+  <dd>No. The whole comparison runs on your iPad. The drawings never leave the
+      device, which also means it works with no signal on site. See the
+      <a href="privacy/">privacy policy</a>.</dd>
+
+  <dt>It says the sheets could not be lined up.</dt>
+  <dd>That is the app refusing to guess. It means the two sheets do not look
+      like versions of the same drawing — most often two different sheets, or a
+      drawing that was redrawn rather than revised. A wrong change list on a
+      drawing is worse than none, so it says so instead.</dd>
+
+  <dt>A change is marked "faint — worth a look".</dt>
+  <dd>The difference was real but slight. Light grey content, a hairline, or a
+      very small mark. It is shown rather than hidden, flagged so you know which
+      ones to check first.</dd>
+
+  <dt>Does it work on scans and photocopies?</dt>
+  <dd>It reads them, and it will tell you on opening that it is looking at a
+      scan rather than a vector drawing. A clean PDF gives the best results.</dd>
+
+  <dt>Can it compare a whole set?</dt>
+  <dd>Sheets are matched by the sheet number printed in the title block, not by
+      page order, so added, dropped and reordered sheets are handled properly.</dd>
+
+  <dt>How do I cancel?</dt>
+  <dd>In the Settings app: tap your name, then Subscriptions, then Plan Overlay.
+      Apple handles subscriptions, not us.</dd>
+</dl>
+
+<h2>Still stuck</h2>
+<p>Email <a href="mailto:3mailsam@gmail.com">3mailsam@gmail.com</a>. If it is
+about a specific comparison, saying which two sheets and what you expected to
+see helps most.</p>
+
+<footer>
+  Plan Overlay is made by Sam Alexander LLC. ·
+  <a href="privacy/">Privacy policy</a>
+</footer>
+
+</body>
+</html>
